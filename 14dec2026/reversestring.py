@@ -1,7 +1,8 @@
-def reversestring(s):
-    if len(s) <=1:
-        return s
-    return reversestring(s[1:]) + [s[0]]
+def fn_rec(data):
+    if len(data) <= 1:
+        return data
+    return fn_rec(data[1:]) + [data[0]]
 
-s=["h","e","l","l","o"]
-print(reverseString(s))  
+data=["h", "e", "l", "l", "o"]
+op = fn_rec(data)
+print(op)  
