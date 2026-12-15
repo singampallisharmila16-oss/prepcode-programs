@@ -1,7 +1,7 @@
 class Calculator:
     def add(self,a,b):
         print("addition=",a+b)
-    def sub(self,a,d):
+    def sub(self,a,b):
         print("subtraction ",a-b)
     def div(self,a,b):
         print("divison",a/b)
@@ -13,7 +13,4 @@ b = int(input("enter the second number: "))
 c.add(a,b)
 c.mul(a,b)
 c.sub(a,b)
-if b != 0:
-    c.div(a,b)
-else:
-    print("division is not possible")
+c.div(a,b)
