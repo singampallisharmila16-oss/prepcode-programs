@@ -1,5 +1,5 @@
 class student:
     def greet(self):
-        print("helloworld")
+        print("hello")
 s1=student()
 s1.greet()
