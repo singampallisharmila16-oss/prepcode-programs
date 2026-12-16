@@ -8,4 +8,8 @@ class Bank:
     def loan(self):
         eligible = False
         if self.balance > 10000:
-            eligible = Tru
+            eligible = True
+        print(f"loan eligible: {eligible}")
+u1 = Bank("Aron",999,1234567890)
+u1.percentage()
+u1.loan()
