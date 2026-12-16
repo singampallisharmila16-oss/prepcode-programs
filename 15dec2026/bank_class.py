@@ -8,4 +8,4 @@ class Bank:
     def loan(self):
         eligible = False
         if self.balance > 10000:
-            eligi
+            eligible = Tru
